@@ -1,8 +1,10 @@
 {
-  "name": "ai-mock-interview-react-type",
+  "name": "ai-mock-interview-react-vite-typescript",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "author": "pritesh35",
+  "description": "AI-powered mock interview platform built with React, TypeScript, and Vite",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
